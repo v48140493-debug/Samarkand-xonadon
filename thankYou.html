@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arizangiz qabul qilindi</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:," />
+  <style>*{margin:0;padding:0;box-sizing:border-box}@font-face{font-family:Bebas Fallback;src:local("Arial Bold"),local("Roboto Bold"),local("Arial");size-adjust:56.8%}html{-webkit-text-size-adjust:100%}body{font:400 17px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#000;background:#fff}.btn{display:block;width:100%;max-width:400px;margin:0 auto;padding:23px 20px 21px;border:0;border-radius:46px;background:radial-gradient(ellipse at 50% 50%,#4cc822,#43bb19);box-shadow:inset 0 2px 5px #8ff067,inset 0 -3px 4px #2f9a10;color:#fff;font:400 clamp(29px,9.2vw,38px)/1.05 "Bebas Neue","Bebas Fallback",sans-serif;letter-spacing:.03em;text-align:center;text-decoration:none;text-transform:uppercase;white-space:nowrap;cursor:pointer}.thanks{max-width:480px;min-height:100vh;margin:0 auto;padding:88px 20px 40px;text-align:center}.thanks__title{font:400 44px/1.1 Bebas Neue,Bebas Fallback,sans-serif;text-transform:uppercase}.thanks__text{margin:14px 0 28px;font-size:18px}[hidden]{display:none!important}</style>
+  <link rel="preload" href="./fonts/BebasNeue-Subset.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./css/main.css" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="./css/main.css" />
+  </noscript>
+</head>
+
+<body>
+  <main class="thanks">
+    <div role="status">
+      <h1 class="thanks__title" id="statusTitle">Arizangiz yuborilmoqda</h1>
+      <p class="thanks__text" id="statusText">Bir necha soniya kuting, sahifani yopmang.</p>
+    </div>
+    <button class="btn" id="retry" type="button" hidden>Qayta yuborish</button>
+    <a class="btn" id="telegram" hidden>Kanalga o‘tish</a>
+  </main>
+  <script src="./js/thankYou.js" defer></script>
+  <!-- Meta Pixel Code -->
+  <script defer>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt="" loading="lazy" decoding="async" src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+</body>
+
+</html>
